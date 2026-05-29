@@ -2,8 +2,9 @@
 <!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
 <suite name="QualityHR Test Suite" parallel="false">
 
-    <test name="Placeholder">
+    <test name="All Tests">
         <classes>
+            <class name="com.qualityhr.tests.LoginTest"/>
         </classes>
     </test>
 
