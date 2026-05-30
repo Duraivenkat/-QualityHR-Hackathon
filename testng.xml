@@ -2,10 +2,18 @@
 <!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
 <suite name="QualityHR Test Suite" parallel="false">
 
-    <test name="Employee &amp; Leave Tests">
+    <listeners>
+        <listener class-name="com.qualityhr.listeners.TestListener"/>
+    </listeners>
+
+    <test name="All QualityHR Tests">
         <classes>
+            <class name="com.qualityhr.tests.LoginTest"/>
             <class name="com.qualityhr.tests.EmployeeTest"/>
             <class name="com.qualityhr.tests.LeaveTest"/>
+            <class name="com.qualityhr.tests.AdminTest"/>
+            <class name="com.qualityhr.tests.FormValidationTest"/>
         </classes>
     </test>
+
 </suite>
