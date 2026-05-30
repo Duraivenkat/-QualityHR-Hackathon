@@ -1,6 +1,7 @@
 package com.qualityhr.base;
 
 import com.qualityhr.config.ConfigReader;
+import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.support.ui.ExpectedConditions;
@@ -26,12 +27,22 @@ public class BasePage {
         wait.until(ExpectedConditions.elementToBeClickable(element));
     }
 
+    public void waitForLoaderToDisappear() {
+        try {
+            WebDriverWait shortWait = new WebDriverWait(driver, Duration.ofSeconds(2));
+            shortWait.until(ExpectedConditions.visibilityOfElementLocated(By.cssSelector(".oxd-form-loader")));
+            wait.until(ExpectedConditions.invisibilityOfElementLocated(By.cssSelector(".oxd-form-loader")));
+        } catch (Exception e) { }
+    }
+
     public void clickElement(WebElement element) {
+        waitForLoaderToDisappear();
         waitForElementClickable(element);
         element.click();
     }
 
     public void enterText(WebElement element, String text) {
+        waitForLoaderToDisappear();
         waitForElementVisible(element);
         element.clear();
         element.sendKeys(text);
