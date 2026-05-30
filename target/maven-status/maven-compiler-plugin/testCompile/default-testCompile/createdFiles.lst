@@ -1,0 +1,11 @@
+com\qualityhr\config\ConfigReader.class
+com\qualityhr\pages\LoginPage.class
+com\qualityhr\base\BaseTest.class
+com\qualityhr\tests\EmployeeTest.class
+com\qualityhr\pages\EmployeePage.class
+com\qualityhr\pages\LeavePage.class
+com\qualityhr\pages\DashboardPage.class
+com\qualityhr\tests\LoginTest.class
+com\qualityhr\base\BasePage.class
+com\qualityhr\tests\LeaveTest.class
+com\qualityhr\utils\ScreenshotUtil.class
