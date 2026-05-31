@@ -23,7 +23,7 @@ public class EmployeePage extends BasePage {
     private WebElement lastNameInput;
 
     @FindBy(css = ".oxd-button--secondary")
-    private WebElement saveButton;
+    public WebElement saveButton;
 
     @FindBy(css = ".oxd-toast-container")
     private WebElement successToast;
